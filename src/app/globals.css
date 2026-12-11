@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+/* Dark mode keys off the html[data-theme] attribute, not the OS media query. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ------------------------------------------------------------------ */
+/* Theme tokens. Every component uses these, so both themes switch     */
+/* together. Palette: Blackberry #3F2A47, Empire #3C1A4F, Bloom        */
+/* #381932, Lavender #E6E6FA, Vanilla Ice #F0EADA, Champagne #F7E7CE,  */
+/* Milk #FFF3E6, Mint Cream #F5FFFA.                                   */
+/* ------------------------------------------------------------------ */
+:root,
+[data-theme="dark"] {
+  --bg: #150f1a;
+  --bg-nav: rgb(21 15 26 / 0.78);
+  --surface: #1d1523;
+  --surface-2: #271c2f;
+  --line: #3f2a47; /* Blackberry */
+  --line-strong: #5a4364;
+  --ink: #e6e6fa; /* Lavender */
+  --muted: #b5abc6;
+  --subtle: #938aa6;
+  --accent: #b9a0e8; /* circuit lilac from the logo */
+  --accent-soft: rgb(185 160 232 / 0.12);
+  --accent-ink: #1b1022;
+  --status-bg: rgb(247 231 206 / 0.1);
+  --status-ink: #f7e7ce; /* Champagne */
+  --glow: #3c1a4f; /* Empire */
+  --glow-2: #381932; /* Bloom */
+}
+
+[data-theme="light"] {
+  --bg: #fff6ec; /* Milk, slightly lifted */
+  --bg-nav: rgb(255 246 236 / 0.82);
+  --surface: #f5fffa; /* Mint Cream */
+  --surface-2: #ecebf8; /* Lavender tint */
+  --line: #e7dcc9; /* Vanilla Ice, deepened for visible edges */
+  --line-strong: #cbbcd2;
+  --ink: #3c1a4f; /* Empire */
+  --muted: #5b4767;
+  --subtle: #746381;
+  --accent: #6f45aa;
+  --accent-soft: rgb(111 69 170 / 0.09);
+  --accent-ink: #fff3e6; /* Milk */
+  --status-bg: #f7e7ce; /* Champagne */
+  --status-ink: #381932; /* Bloom */
+  --glow: #e6e6fa; /* Lavender */
+  --glow-2: #f7e7ce; /* Champagne */
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-status-bg: var(--status-bg);
+  --color-status-ink: var(--status-ink);
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-arabic: var(--font-arabic), var(--font-geist), sans-serif;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  scroll-padding-top: 5.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* Theme-specific visibility (logo, toggle icons). Works before hydration. */
+[data-theme="light"] .theme-dark-only,
+[data-theme="dark"] .theme-light-only {
+  display: none !important;
+}
+
+/* Short colour crossfade only while the theme is being switched. */
+.theme-switching,
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition:
+    background-color 300ms ease,
+    border-color 300ms ease,
+    color 300ms ease,
+    fill 300ms ease !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Blinking terminal cursor */
+.cursor-blink {
+  animation: blink 1.1s steps(1) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Terminal lines appear one after another on load */
+.term-line {
+  opacity: 0;
+  animation: term-in 320ms ease-out forwards;
+  animation-delay: calc(var(--i, 0) * 140ms + 200ms);
+}
+@keyframes term-in {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-blink,
+  .term-line {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* Faint dotted grid used behind the hero */
+.dot-grid {
+  background-image: radial-gradient(var(--line) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse at 70% 40%, black 10%, transparent 70%);
+}
