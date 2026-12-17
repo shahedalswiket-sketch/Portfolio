@@ -67,7 +67,7 @@ export function Contact() {
           ) : null}
 
           <ul className="flex flex-wrap gap-2 pt-2">
-            {socials.map((s) => {
+            {socials.filter((s) => s.href).map((s) => {
               const Glyph = s.label === "GitHub" ? GithubGlyph : LinkedInGlyph;
               return (
                 <li key={s.label}>

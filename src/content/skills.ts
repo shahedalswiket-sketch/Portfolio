@@ -13,7 +13,9 @@ export type SkillCategory = {
     | "pen"
     | "wrench"
     | "users"
-    | "compass";
+    | "compass"
+    | "shield"
+    | "binary";
   items: string[];
 };
 
@@ -28,13 +30,13 @@ export const skillCategories: SkillCategory[] = [
     id: "languages",
     title: "Programming Languages",
     icon: "code",
-    items: ["Python", "Java", "C", "C++"],
+    items: ["Python", "Java", "C#", "C++", "JavaScript", "SQL"],
   },
   {
     id: "web",
     title: "Web Development",
     icon: "globe",
-    items: ["HTML", "CSS", "PHP", "Responsive Web Design"],
+    items: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express", "PHP", "Responsive Web Design"],
   },
   {
     id: "mobile",
@@ -46,25 +48,60 @@ export const skillCategories: SkillCategory[] = [
     id: "ai",
     title: "AI and Data Science",
     icon: "brain",
-    items: ["Data Mining", "K-Means Clustering", "RFM Segmentation", "SHAP Explainability", "Google Colab"],
+    items: [
+      "Machine Learning",
+      "Data Mining",
+      "K-Means Clustering",
+      "RFM Segmentation",
+      "SHAP Explainability",
+      "Pandas",
+      "scikit-learn",
+      "Google Colab",
+    ],
   },
   {
     id: "hardware",
     title: "Hardware and Embedded Systems",
     icon: "cpu",
-    items: ["Arduino", "ESP32", "Embedded Systems"],
+    items: ["Arduino", "ESP32", "Embedded Systems", "IoT", "Circuit Building", "Sensors"],
   },
   {
     id: "design",
     title: "UI/UX and Design",
     icon: "pen",
-    items: ["UI/UX Design", "Figma"],
+    items: [
+      "UI/UX Design",
+      "Figma",
+      "Prototyping",
+      "User-Centered Design",
+      "Usability Testing",
+      "Heuristic Evaluation",
+    ],
+  },
+  {
+    id: "security",
+    title: "Cybersecurity",
+    icon: "shield",
+    items: ["Kali Linux", "Penetration Testing", "Nmap", "sqlmap", "John the Ripper", "Nikto", "Cryptography"],
+  },
+  {
+    id: "cs",
+    title: "Computer Science Foundations",
+    icon: "binary",
+    items: [
+      "Algorithm Analysis",
+      "Object-Oriented Programming",
+      "Databases",
+      "Automata Theory",
+      "ANTLR4",
+      "Software Engineering",
+    ],
   },
   {
     id: "tools",
     title: "Tools and Platforms",
     icon: "wrench",
-    items: ["Git", "GitHub", "Supabase", "Node.js", "React"],
+    items: ["Git", "GitHub", "MySQL", "Supabase", "Java Swing", "Vite"],
   },
   {
     id: "soft",

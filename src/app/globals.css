@@ -48,6 +48,121 @@
   --glow-2: #f7e7ce; /* Champagne */
 }
 
+/* ------------------------------------------------------------------ */
+/* Color themes, picked from the theme menu (html[data-color]).        */
+/* "lilac" is the default palette above; the others override it.       */
+/* ------------------------------------------------------------------ */
+[data-theme="dark"][data-color="ocean"] {
+  --bg: #0d1419;
+  --bg-nav: rgb(13 20 25 / 0.78);
+  --surface: #121c23;
+  --surface-2: #19262f;
+  --line: #253a47;
+  --line-strong: #3a5566;
+  --ink: #e3f1f8;
+  --muted: #a9c0cc;
+  --subtle: #86a0ad;
+  --accent: #6cc4e8;
+  --accent-soft: rgb(108 196 232 / 0.12);
+  --accent-ink: #08141a;
+  --status-bg: rgb(108 196 232 / 0.12);
+  --status-ink: #cdeaf6;
+  --glow: #123a52;
+  --glow-2: #0f2f3a;
+}
+[data-theme="light"][data-color="ocean"] {
+  --bg: #f3f8fa;
+  --bg-nav: rgb(243 248 250 / 0.82);
+  --surface: #fbfeff;
+  --surface-2: #e6f1f6;
+  --line: #d5e3ea;
+  --line-strong: #b4cbd6;
+  --ink: #12364a;
+  --muted: #3f5f70;
+  --subtle: #5d7a89;
+  --accent: #1f74a8;
+  --accent-soft: rgb(31 116 168 / 0.09);
+  --accent-ink: #f3f8fa;
+  --status-bg: #dcecf5;
+  --status-ink: #12364a;
+  --glow: #dcecf5;
+  --glow-2: #e6f4ef;
+}
+
+[data-theme="dark"][data-color="forest"] {
+  --bg: #0f1611;
+  --bg-nav: rgb(15 22 17 / 0.78);
+  --surface: #141e17;
+  --surface-2: #1b281f;
+  --line: #2b4033;
+  --line-strong: #405a49;
+  --ink: #e6f4ea;
+  --muted: #aec5b5;
+  --subtle: #8aa393;
+  --accent: #7fd3a0;
+  --accent-soft: rgb(127 211 160 / 0.12);
+  --accent-ink: #0a160e;
+  --status-bg: rgb(127 211 160 / 0.12);
+  --status-ink: #d4f0de;
+  --glow: #173d26;
+  --glow-2: #1f3320;
+}
+[data-theme="light"][data-color="forest"] {
+  --bg: #f5f9f3;
+  --bg-nav: rgb(245 249 243 / 0.82);
+  --surface: #fcfffb;
+  --surface-2: #e9f2e6;
+  --line: #d9e5d3;
+  --line-strong: #b8ccb0;
+  --ink: #1d3b27;
+  --muted: #45604d;
+  --subtle: #61796a;
+  --accent: #2f7d4f;
+  --accent-soft: rgb(47 125 79 / 0.09);
+  --accent-ink: #f5f9f3;
+  --status-bg: #e2efdc;
+  --status-ink: #1d3b27;
+  --glow: #e2efdc;
+  --glow-2: #f3ecd6;
+}
+
+[data-theme="dark"][data-color="rose"] {
+  --bg: #1a0f13;
+  --bg-nav: rgb(26 15 19 / 0.78);
+  --surface: #23151a;
+  --surface-2: #2f1c23;
+  --line: #4a2a36;
+  --line-strong: #66404e;
+  --ink: #fae6ec;
+  --muted: #c9abb5;
+  --subtle: #a68a94;
+  --accent: #f09ab4;
+  --accent-soft: rgb(240 154 180 / 0.12);
+  --accent-ink: #220f15;
+  --status-bg: rgb(240 154 180 / 0.12);
+  --status-ink: #fad7e2;
+  --glow: #4f1a2c;
+  --glow-2: #3a1928;
+}
+[data-theme="light"][data-color="rose"] {
+  --bg: #fff6f6;
+  --bg-nav: rgb(255 246 246 / 0.82);
+  --surface: #fffbfb;
+  --surface-2: #f8e9ee;
+  --line: #ecd9dd;
+  --line-strong: #d6b5bf;
+  --ink: #4f1a2c;
+  --muted: #6b4652;
+  --subtle: #85636e;
+  --accent: #b23a63;
+  --accent-soft: rgb(178 58 99 / 0.09);
+  --accent-ink: #fff6f6;
+  --status-bg: #f8e1e8;
+  --status-ink: #4f1a2c;
+  --glow: #fae6ec;
+  --glow-2: #f7e7ce;
+}
+
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
@@ -145,7 +260,31 @@ body {
   }
 }
 
+/* Raji'aha cover: logo first, then fades to the exhibition photo, and back */
+.rajiaha-logo {
+  animation: rajiaha-swap 9s ease-in-out infinite;
+}
+@keyframes rajiaha-swap {
+  0%,
+  38% {
+    opacity: 1;
+    transform: none;
+  }
+  48%,
+  90% {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .rajiaha-logo {
+    animation: none;
+  }
   .cursor-blink,
   .term-line {
     animation: none;

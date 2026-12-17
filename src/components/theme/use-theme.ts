@@ -1,7 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useSyncExternalStore } from "react";
-import { DEFAULT_THEME, THEME_STORAGE_KEY, type Theme } from "@/lib/theme";
+import {
+  COLOR_STORAGE_KEY,
+  DEFAULT_COLOR,
+  DEFAULT_THEME,
+  THEME_STORAGE_KEY,
+  isColorTheme,
+  type ColorTheme,
+  type Theme,
+} from "@/lib/theme";
 
 // The <html data-theme> attribute is the single source of truth.
 // The boot script sets it before paint; this hook subscribes to it.
@@ -70,4 +78,45 @@ export function useTheme() {
   }, [setTheme]);
 
   return { theme, setTheme, toggleTheme };
+}
+
+/* Color theme ---------------------------------------------------------- */
+
+function subscribeColor(onChange: () => void) {
+  const observer = new MutationObserver(onChange);
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["data-color"],
+  });
+  return () => observer.disconnect();
+}
+
+function getColorSnapshot(): ColorTheme {
+  const value = document.documentElement.getAttribute("data-color");
+  return isColorTheme(value) ? value : DEFAULT_COLOR;
+}
+
+function getColorServerSnapshot(): ColorTheme {
+  return DEFAULT_COLOR;
+}
+
+export function useColorTheme() {
+  const color = useSyncExternalStore(subscribeColor, getColorSnapshot, getColorServerSnapshot);
+
+  const setColor = useCallback((next: ColorTheme) => {
+    const root = document.documentElement;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion) {
+      root.classList.add("theme-switching");
+      window.setTimeout(() => root.classList.remove("theme-switching"), 350);
+    }
+    root.setAttribute("data-color", next);
+    try {
+      localStorage.setItem(COLOR_STORAGE_KEY, next);
+    } catch {
+      // Storage unavailable; the color still applies for this visit.
+    }
+  }, []);
+
+  return { color, setColor };
 }

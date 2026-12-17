@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { navItems, site } from "@/content/site";
 import { Logo } from "./Logo";
+import { ColorSwatches, ThemeMenu } from "./theme/ThemeMenu";
 import { ThemeToggle } from "./theme/ThemeToggle";
 
 type Props = { cvButton: React.ReactNode; cvButtonMobile: React.ReactNode };
@@ -115,7 +116,7 @@ export function Navbar({ cvButton, cvButtonMobile }: Props) {
 
         <div className="flex items-center gap-2">
           <div className="hidden lg:block">{cvButton}</div>
-          <ThemeToggle />
+          <ThemeMenu />
           <button
             ref={menuButton}
             type="button"
@@ -157,6 +158,7 @@ export function Navbar({ cvButton, cvButtonMobile }: Props) {
         <div className="mt-5 flex flex-wrap items-center gap-3">
           {cvButtonMobile}
           <ThemeToggle showLabel />
+          <ColorSwatches />
         </div>
       </div>
     </header>

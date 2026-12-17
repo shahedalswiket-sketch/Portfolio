@@ -9,7 +9,7 @@ export const site = {
   email: "shahedalswiket@gmail.com",
   phone: "+966 593344906",
   /** Set to true to show the phone number in the contact section. */
-  showPhone: false,
+  showPhone: true,
   intro:
     "I'm a Computer Science student passionate about building interactive experiences and practical software solutions. My interests span game development, web technologies, artificial intelligence, and embedded systems. I enjoy combining technical problem-solving with creative thinking to turn ideas into functional projects.",
   description:
@@ -26,7 +26,7 @@ export const site = {
 /** Social profiles. Leave `href` as null until a real URL is available. */
 export const socials: { label: string; href: string | null }[] = [
   { label: "LinkedIn", href: null },
-  { label: "GitHub", href: null },
+  { label: "GitHub", href: "https://github.com/shahedalswiket-sketch" },
 ];
 
 export const navItems = [
@@ -39,13 +39,3 @@ export const navItems = [
   { id: "contact", label: "Contact" },
 ] as const;
 
-export const palette = [
-  { name: "Blackberry", hex: "#3F2A47", role: "Borders and dividers in dark mode" },
-  { name: "Empire", hex: "#3C1A4F", role: "Light-mode text; dark-mode glow" },
-  { name: "Bloom", hex: "#381932", role: "Depth glow; light-mode status text" },
-  { name: "Lavender", hex: "#E6E6FA", role: "Primary text in dark mode" },
-  { name: "Vanilla Ice", hex: "#F0EADA", role: "Light-mode borders and edges" },
-  { name: "Champagne", hex: "#F7E7CE", role: "Status badges and highlights" },
-  { name: "Milk", hex: "#FFF3E6", role: "Light-mode background base" },
-  { name: "Mint Cream", hex: "#F5FFFA", role: "Light-mode card surfaces" },
-] as const;

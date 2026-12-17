@@ -80,19 +80,21 @@ export const leadership = [
     ],
   },
   {
-    org: "Firq Hackathon",
+    org: "FARQ Hackathon",
     place: "Al Yamamah University",
     role: "Team member, Team 4ward",
-    points: ["Developed the Continuum platform with Team 4ward"],
+    points: [
+      "Developed the Continuum platform with Team 4ward",
+      "Advanced with the team to the second phase",
+      "Attended the Pre-FARQ workshops",
+    ],
     link: { label: "View Continuum", href: "/projects/continuum" },
   },
 ];
 
 export const goals = [
-  "Gain international experience in the game development industry",
-  "Pursue international internship opportunities, particularly in Japan",
-  "Explore opportunities such as HENNGE's Global Internship Program",
-  "Participate in more game jams",
-  "Develop stronger skills in 3D game development",
-  "Eventually establish an independent game studio",
+  "Wrapping up my CS degree and AI graduation project",
+  "Leading the Game Development Committee at my university's programming club",
+  "Building small Unity prototypes to sharpen gameplay programming",
+  "Learning 3D modeling and 3D game workflows",
 ];

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, ArrowUpRight, UsersRound } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, FileText, UsersRound } from "lucide-react";
 import { getProject, projects } from "@/content/projects";
 import { MediaSlot, Pending, ProjectPreview, StatusBadge, TechTag } from "@/components/ui";
 
@@ -125,12 +125,44 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
               ))}
             </div>
           </section>
+
+          {project.documents?.length ? (
+            <section aria-labelledby="documents">
+              <h2 id="documents" className="font-mono text-sm text-accent">
+                # documents
+              </h2>
+              <ul className="mt-4 space-y-3">
+                {project.documents.map((d) => (
+                  <li key={d.href}>
+                    <a
+                      href={d.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-4 rounded-xl border border-line bg-surface p-4 transition-colors hover:border-accent"
+                    >
+                      <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-accent-soft text-accent">
+                        <FileText className="size-5" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-medium text-ink">{d.title}</span>
+                        <span className="block font-mono text-xs text-subtle">{d.meta}</span>
+                      </span>
+                      <ArrowUpRight
+                        className="size-4 shrink-0 text-subtle transition-colors group-hover:text-accent"
+                        aria-hidden="true"
+                      />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
         </div>
 
         <aside className="space-y-5 lg:sticky lg:top-24 lg:h-fit">
-          <div className="rounded-2xl border border-accent/40 bg-surface p-5">
-            <h2 className="font-mono text-xs uppercase tracking-wider text-accent">My contributions</h2>
-            {project.contributions ? (
+          {project.teamEffort || !project.contributions ? null : (
+            <div className="rounded-2xl border border-accent/40 bg-surface p-5">
+              <h2 className="font-mono text-xs uppercase tracking-wider text-accent">My contributions</h2>
               <ul className="mt-3 space-y-2.5">
                 {project.contributions.map((c) => (
                   <li key={c} className="flex gap-2.5 text-sm text-ink">
@@ -139,12 +171,8 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
                   </li>
                 ))}
               </ul>
-            ) : (
-              <div className="mt-3">
-                <Pending>individual contribution details will be added.</Pending>
-              </div>
-            )}
-          </div>
+            </div>
+          )}
 
           {project.team ? (
             <div className="rounded-2xl border border-line bg-surface p-5">
@@ -152,9 +180,6 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
               <p className="mt-3 flex gap-2.5 text-sm text-ink">
                 <UsersRound className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
                 {project.team}
-              </p>
-              <p className="mt-2 text-xs leading-relaxed text-subtle">
-                This is a team project. Only the contributions listed above are mine.
               </p>
             </div>
           ) : null}

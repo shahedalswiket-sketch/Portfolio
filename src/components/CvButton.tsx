@@ -16,22 +16,8 @@ export function CvButton({ variant = "outline", size = "md", className = "" }: P
       : "border border-line-strong bg-surface text-ink hover:border-accent hover:text-accent";
   const base = `inline-flex items-center justify-center gap-2 rounded-full font-medium transition ${sizing} ${className}`;
 
-  if (!site.cv.available) {
-    return (
-      <button
-        type="button"
-        disabled
-        title="CV will be available soon"
-        className={`${base} cursor-not-allowed border border-dashed border-line-strong text-subtle`}
-      >
-        <Download className="size-4" aria-hidden="true" />
-        Download CV
-        <span className="rounded-full bg-surface-2 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider">
-          soon
-        </span>
-      </button>
-    );
-  }
+  // No CV file yet: show nothing rather than a disabled "soon" button.
+  if (!site.cv.available) return null;
 
   return (
     <a href={`/${site.cv.fileName}`} download={site.cv.fileName} className={`${base} ${look}`}>

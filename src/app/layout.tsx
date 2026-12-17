@@ -4,7 +4,7 @@ import { CvButton } from "@/components/CvButton";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { site } from "@/content/site";
-import { DEFAULT_THEME, themeBootScript } from "@/lib/theme";
+import { DEFAULT_COLOR, DEFAULT_THEME, themeBootScript } from "@/lib/theme";
 import "./globals.css";
 
 const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
@@ -62,6 +62,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       data-theme={DEFAULT_THEME}
+      data-color={DEFAULT_COLOR}
       suppressHydrationWarning
       className={`${geist.variable} ${jetbrains.variable} ${arabic.variable}`}
     >

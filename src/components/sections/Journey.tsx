@@ -115,18 +115,18 @@ export function Goals() {
     <Section
       id="goals"
       index="07"
-      kicker="roadmap"
-      title="Where I'm heading"
-      intro="The next steps I'm working toward in my career."
+      kicker="now"
+      title="What I'm doing now"
+      intro="What I'm focused on at the moment."
     >
       <div className="overflow-hidden rounded-2xl border border-line bg-surface">
-        <div className="border-b border-line px-5 py-3 font-mono text-xs text-subtle">~/shahed/ROADMAP.md</div>
+        <div className="border-b border-line px-5 py-3 font-mono text-xs text-subtle">~/shahed/NOW.md</div>
         <ul className="divide-y divide-line">
           {goals.map((goal, i) => (
             <li key={goal} className="flex items-start gap-4 px-5 py-4">
               <span className="font-mono text-xs leading-6 text-subtle">{String(i + 1).padStart(2, "0")}</span>
               <span aria-hidden="true" className="font-mono text-sm leading-6 text-accent">
-                [ ]
+                [~]
               </span>
               <span className="leading-6 text-ink">{goal}</span>
             </li>
