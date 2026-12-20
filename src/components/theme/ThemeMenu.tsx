@@ -25,8 +25,13 @@ export function ColorSwatches({ className = "" }: { className?: string }) {
               selected ? "border-ink" : "border-transparent"
             }`}
           >
-            <span className="grid size-6 place-items-center rounded-full" style={{ background: c.swatch }}>
-              {selected ? <Check className="size-3.5 text-white" strokeWidth={3} aria-hidden="true" /> : null}
+            <span
+              className="grid size-6 place-items-center rounded-full ring-1 ring-line-strong"
+              style={{ background: `linear-gradient(135deg, ${c.swatch[0]} 50%, ${c.swatch[1]} 50%)` }}
+            >
+              {selected ? <span className="grid size-4 place-items-center rounded-full bg-black/45">
+                  <Check className="size-3 text-white" strokeWidth={3} aria-hidden="true" />
+                </span> : null}
             </span>
           </button>
         );

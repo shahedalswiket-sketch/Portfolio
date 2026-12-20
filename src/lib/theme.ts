@@ -7,16 +7,16 @@ export const DEFAULT_THEME: Theme = "dark";
 
 /** Color themes recolor the whole site; each has a light and a dark version in globals.css. */
 export const COLOR_THEMES = [
-  { id: "lilac", name: "Lilac", swatch: "#8b5fc7" },
-  { id: "ocean", name: "Ocean", swatch: "#2f8fc4" },
-  { id: "forest", name: "Forest", swatch: "#3f9a63" },
-  { id: "rose", name: "Rose", swatch: "#c94f78" },
+  { id: "imperial", name: "Imperial purple & Champagne", swatch: ["#3c1a4f", "#f7e7ce"] },
+  { id: "lilac", name: "Lilac & Lemon", swatch: ["#c7a0d6", "#fdf4ac"] },
+  { id: "midnight", name: "Midnight Violet & Dry Sage", swatch: ["#261732", "#aea989"] },
+  { id: "mint", name: "Soft Mint & Plum", swatch: ["#4a234f", "#bfe3d0"] },
 ] as const;
 
 export type ColorTheme = (typeof COLOR_THEMES)[number]["id"];
 
 export const COLOR_STORAGE_KEY = "color";
-export const DEFAULT_COLOR: ColorTheme = "lilac";
+export const DEFAULT_COLOR: ColorTheme = "imperial";
 
 const colorIds = COLOR_THEMES.map((c) => c.id);
 

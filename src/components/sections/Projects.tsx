@@ -150,7 +150,7 @@ export function Projects() {
       title="Selected projects"
       intro="Games, web platforms, AI, and hardware. For team projects, each card states my own contribution separately from the team's work."
     >
-      <div className="space-y-16">
+      <div className="space-y-12">
         <div>
           <GroupHeading id="projects-graduation" name="graduation-project" />
           <ProjectGrid items={graduation} labelledBy="projects-graduation" />

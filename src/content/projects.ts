@@ -225,6 +225,7 @@ export const projects: Project[] = [
         src: "/projects/voltguard/hardware-demo.mp4",
         alt: "VoltGuard hardware prototype running",
         caption: "Hardware demo",
+        link: { label: "Code", href: "https://github.com/shahedalswiket-sketch/VoltGuard" },
       },
       {
         kind: "image",

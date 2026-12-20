@@ -7,10 +7,7 @@ export function Footer() {
       <div>
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-5 py-8 sm:flex-row sm:items-center sm:px-8">
           <div className="flex items-center gap-3">
-            <Logo width={40} />
-            <span className="font-mono text-sm text-muted">
-              <span className="text-accent">&gt;</span> {site.handle}
-            </span>
+            <Logo size={14} />
           </div>
           <p className="text-sm text-subtle">
             © {site.name} · {site.location}

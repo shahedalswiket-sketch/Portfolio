@@ -4,163 +4,165 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 /* ------------------------------------------------------------------ */
-/* Theme tokens. Every component uses these, so both themes switch     */
-/* together. Palette: Blackberry #3F2A47, Empire #3C1A4F, Bloom        */
-/* #381932, Lavender #E6E6FA, Vanilla Ice #F0EADA, Champagne #F7E7CE,  */
-/* Milk #FFF3E6, Mint Cream #F5FFFA.                                   */
+/* Theme tokens. Every component uses these, so both modes switch      */
+/* together. Default color theme: Imperial purple #3C1A4F and          */
+/* Champagne #F7E7CE.                                                  */
 /* ------------------------------------------------------------------ */
 :root,
 [data-theme="dark"] {
-  --bg: #150f1a;
-  --bg-nav: rgb(21 15 26 / 0.78);
-  --surface: #1d1523;
-  --surface-2: #271c2f;
-  --line: #3f2a47; /* Blackberry */
-  --line-strong: #5a4364;
-  --ink: #e6e6fa; /* Lavender */
-  --muted: #b5abc6;
-  --subtle: #938aa6;
-  --accent: #b9a0e8; /* circuit lilac from the logo */
-  --accent-soft: rgb(185 160 232 / 0.12);
-  --accent-ink: #1b1022;
+  --bg: #1a0d22;
+  --bg-nav: rgb(26 13 34 / 0.78);
+  --surface: #23122d;
+  --surface-2: #2e1a3a;
+  --line: #44295a;
+  --line-strong: #5d3f73;
+  --ink: #f7e7ce; /* Champagne */
+  --muted: #d6c6b2;
+  --subtle: #ac9c90;
+  --accent: #f7e7ce;
+  --accent-soft: rgb(247 231 206 / 0.1);
+  --accent-ink: #3c1a4f; /* Imperial purple */
   --status-bg: rgb(247 231 206 / 0.1);
-  --status-ink: #f7e7ce; /* Champagne */
-  --glow: #3c1a4f; /* Empire */
-  --glow-2: #381932; /* Bloom */
+  --status-ink: #f7e7ce;
+  --glow: #3c1a4f;
+  --glow-2: #4a2440;
 }
 
 [data-theme="light"] {
-  --bg: #fff6ec; /* Milk, slightly lifted */
-  --bg-nav: rgb(255 246 236 / 0.82);
-  --surface: #f5fffa; /* Mint Cream */
-  --surface-2: #ecebf8; /* Lavender tint */
-  --line: #e7dcc9; /* Vanilla Ice, deepened for visible edges */
-  --line-strong: #cbbcd2;
-  --ink: #3c1a4f; /* Empire */
-  --muted: #5b4767;
-  --subtle: #746381;
-  --accent: #6f45aa;
-  --accent-soft: rgb(111 69 170 / 0.09);
-  --accent-ink: #fff3e6; /* Milk */
+  --bg: #fbf3e6;
+  --bg-nav: rgb(251 243 230 / 0.82);
+  --surface: #fffbf4;
+  --surface-2: #f5e7d0;
+  --line: #e8d6b9;
+  --line-strong: #cfb795;
+  --ink: #3c1a4f; /* Imperial purple */
+  --muted: #5e4668;
+  --subtle: #77637f;
+  --accent: #5a2a78;
+  --accent-soft: rgb(90 42 120 / 0.09);
+  --accent-ink: #f7e7ce;
   --status-bg: #f7e7ce; /* Champagne */
-  --status-ink: #381932; /* Bloom */
-  --glow: #e6e6fa; /* Lavender */
-  --glow-2: #f7e7ce; /* Champagne */
+  --status-ink: #3c1a4f;
+  --glow: #f7e7ce;
+  --glow-2: #eadcef;
 }
 
 /* ------------------------------------------------------------------ */
-/* Color themes, picked from the theme menu (html[data-color]).        */
-/* "lilac" is the default palette above; the others override it.       */
+/* Other color themes, picked from the theme menu (html[data-color]).  */
 /* ------------------------------------------------------------------ */
-[data-theme="dark"][data-color="ocean"] {
-  --bg: #0d1419;
-  --bg-nav: rgb(13 20 25 / 0.78);
-  --surface: #121c23;
-  --surface-2: #19262f;
-  --line: #253a47;
-  --line-strong: #3a5566;
-  --ink: #e3f1f8;
-  --muted: #a9c0cc;
-  --subtle: #86a0ad;
-  --accent: #6cc4e8;
-  --accent-soft: rgb(108 196 232 / 0.12);
-  --accent-ink: #08141a;
-  --status-bg: rgb(108 196 232 / 0.12);
-  --status-ink: #cdeaf6;
-  --glow: #123a52;
-  --glow-2: #0f2f3a;
+
+/* Lilac #C7A0D6 and Lemon #FDF4AC */
+[data-theme="dark"][data-color="lilac"] {
+  --bg: #1b1420;
+  --bg-nav: rgb(27 20 32 / 0.78);
+  --surface: #241a2b;
+  --surface-2: #2f2238;
+  --line: #47355a;
+  --line-strong: #614c74;
+  --ink: #fdf8d8;
+  --muted: #d8c8e0;
+  --subtle: #ad9cb8;
+  --accent: #c7a0d6;
+  --accent-soft: rgb(199 160 214 / 0.12);
+  --accent-ink: #22142a;
+  --status-bg: rgb(253 244 172 / 0.12);
+  --status-ink: #fdf4ac;
+  --glow: #4a2d5c;
+  --glow-2: #3a3418;
 }
-[data-theme="light"][data-color="ocean"] {
-  --bg: #f3f8fa;
-  --bg-nav: rgb(243 248 250 / 0.82);
-  --surface: #fbfeff;
-  --surface-2: #e6f1f6;
-  --line: #d5e3ea;
-  --line-strong: #b4cbd6;
-  --ink: #12364a;
-  --muted: #3f5f70;
-  --subtle: #5d7a89;
-  --accent: #1f74a8;
-  --accent-soft: rgb(31 116 168 / 0.09);
-  --accent-ink: #f3f8fa;
-  --status-bg: #dcecf5;
-  --status-ink: #12364a;
-  --glow: #dcecf5;
-  --glow-2: #e6f4ef;
+[data-theme="light"][data-color="lilac"] {
+  --bg: #fffbe3;
+  --bg-nav: rgb(255 251 227 / 0.82);
+  --surface: #fffef6;
+  --surface-2: #f1e6f6;
+  --line: #ebe0bd;
+  --line-strong: #d2bde0;
+  --ink: #3f2552;
+  --muted: #5f4a70;
+  --subtle: #7a6788;
+  --accent: #8a55a3;
+  --accent-soft: rgb(138 85 163 / 0.09);
+  --accent-ink: #fffbe3;
+  --status-bg: #fdf4ac; /* Lemon */
+  --status-ink: #4a2d5c;
+  --glow: #ead7f1;
+  --glow-2: #fdf4ac;
 }
 
-[data-theme="dark"][data-color="forest"] {
-  --bg: #0f1611;
-  --bg-nav: rgb(15 22 17 / 0.78);
-  --surface: #141e17;
-  --surface-2: #1b281f;
-  --line: #2b4033;
-  --line-strong: #405a49;
-  --ink: #e6f4ea;
-  --muted: #aec5b5;
-  --subtle: #8aa393;
-  --accent: #7fd3a0;
-  --accent-soft: rgb(127 211 160 / 0.12);
-  --accent-ink: #0a160e;
-  --status-bg: rgb(127 211 160 / 0.12);
-  --status-ink: #d4f0de;
-  --glow: #173d26;
-  --glow-2: #1f3320;
+/* Midnight Violet #261732 and Dry Sage #AEA989 */
+[data-theme="dark"][data-color="midnight"] {
+  --bg: #140c1a;
+  --bg-nav: rgb(20 12 26 / 0.78);
+  --surface: #1c1324;
+  --surface-2: #261a30;
+  --line: #3a2c45;
+  --line-strong: #524460;
+  --ink: #eceadf;
+  --muted: #c6c2ad;
+  --subtle: #9b9781;
+  --accent: #aea989;
+  --accent-soft: rgb(174 169 137 / 0.12);
+  --accent-ink: #1a1020;
+  --status-bg: rgb(174 169 137 / 0.14);
+  --status-ink: #dcd8c0;
+  --glow: #261732;
+  --glow-2: #2c2a1e;
 }
-[data-theme="light"][data-color="forest"] {
-  --bg: #f5f9f3;
-  --bg-nav: rgb(245 249 243 / 0.82);
-  --surface: #fcfffb;
-  --surface-2: #e9f2e6;
-  --line: #d9e5d3;
-  --line-strong: #b8ccb0;
-  --ink: #1d3b27;
-  --muted: #45604d;
-  --subtle: #61796a;
-  --accent: #2f7d4f;
-  --accent-soft: rgb(47 125 79 / 0.09);
-  --accent-ink: #f5f9f3;
-  --status-bg: #e2efdc;
-  --status-ink: #1d3b27;
-  --glow: #e2efdc;
-  --glow-2: #f3ecd6;
+[data-theme="light"][data-color="midnight"] {
+  --bg: #f3f2ea;
+  --bg-nav: rgb(243 242 234 / 0.82);
+  --surface: #fbfaf5;
+  --surface-2: #e6e3d4;
+  --line: #dcd8c5;
+  --line-strong: #bdb79c;
+  --ink: #261732;
+  --muted: #4a3d55;
+  --subtle: #6a6070;
+  --accent: #46305a;
+  --accent-soft: rgb(70 48 90 / 0.09);
+  --accent-ink: #f3f2ea;
+  --status-bg: #e2dfcc;
+  --status-ink: #261732;
+  --glow: #e3e0cf;
+  --glow-2: #e4dde9;
 }
 
-[data-theme="dark"][data-color="rose"] {
-  --bg: #1a0f13;
-  --bg-nav: rgb(26 15 19 / 0.78);
-  --surface: #23151a;
-  --surface-2: #2f1c23;
-  --line: #4a2a36;
-  --line-strong: #66404e;
-  --ink: #fae6ec;
-  --muted: #c9abb5;
-  --subtle: #a68a94;
-  --accent: #f09ab4;
-  --accent-soft: rgb(240 154 180 / 0.12);
-  --accent-ink: #220f15;
-  --status-bg: rgb(240 154 180 / 0.12);
-  --status-ink: #fad7e2;
-  --glow: #4f1a2c;
-  --glow-2: #3a1928;
+/* Soft Mint #BFE3D0 and Plum #4A234F */
+[data-theme="dark"][data-color="mint"] {
+  --bg: #170d19;
+  --bg-nav: rgb(23 13 25 / 0.78);
+  --surface: #201322;
+  --surface-2: #2b1a2e;
+  --line: #432a48;
+  --line-strong: #5e4263;
+  --ink: #e9f6ef;
+  --muted: #bcd3c6;
+  --subtle: #93a89c;
+  --accent: #bfe3d0;
+  --accent-soft: rgb(191 227 208 / 0.12);
+  --accent-ink: #2a1230;
+  --status-bg: rgb(191 227 208 / 0.12);
+  --status-ink: #bfe3d0;
+  --glow: #4a234f;
+  --glow-2: #1d3a2e;
 }
-[data-theme="light"][data-color="rose"] {
-  --bg: #fff6f6;
-  --bg-nav: rgb(255 246 246 / 0.82);
-  --surface: #fffbfb;
-  --surface-2: #f8e9ee;
-  --line: #ecd9dd;
-  --line-strong: #d6b5bf;
-  --ink: #4f1a2c;
-  --muted: #6b4652;
-  --subtle: #85636e;
-  --accent: #b23a63;
-  --accent-soft: rgb(178 58 99 / 0.09);
-  --accent-ink: #fff6f6;
-  --status-bg: #f8e1e8;
-  --status-ink: #4f1a2c;
-  --glow: #fae6ec;
-  --glow-2: #f7e7ce;
+[data-theme="light"][data-color="mint"] {
+  --bg: #f2faf5;
+  --bg-nav: rgb(242 250 245 / 0.82);
+  --surface: #fbfefc;
+  --surface-2: #e1f2e8;
+  --line: #cfe6d9;
+  --line-strong: #a9cdb9;
+  --ink: #4a234f; /* Plum */
+  --muted: #634a68;
+  --subtle: #7c6680;
+  --accent: #6b2f72;
+  --accent-soft: rgb(107 47 114 / 0.09);
+  --accent-ink: #f2faf5;
+  --status-bg: #bfe3d0; /* Soft Mint */
+  --status-ink: #3a1a3f;
+  --glow: #d6efe2;
+  --glow-2: #eadcec;
 }
 
 @theme inline {
@@ -181,6 +183,9 @@
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
   --font-arabic: var(--font-arabic), var(--font-geist), sans-serif;
+  --font-calligraphy: var(--font-ruqaa), var(--font-arabic), serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-brand: var(--font-jakarta), var(--font-geist), sans-serif;
 }
 
 html {
@@ -297,4 +302,72 @@ body {
   background-image: radial-gradient(var(--line) 1px, transparent 1px);
   background-size: 22px 22px;
   mask-image: radial-gradient(ellipse at 70% 40%, black 10%, transparent 70%);
+}
+
+/* Homepage logo entrance: SH, then the divider drawing down, then the two names, then the rest of the hero. */
+@media (prefers-reduced-motion: no-preference) {
+  .logo-in {
+    animation: logo-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .logo-in-mark {
+    animation: logo-in-mark 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .logo-in-2 {
+    animation-delay: 0.55s;
+  }
+  .logo-in-3 {
+    animation-delay: 0.75s;
+  }
+  .logo-line {
+    animation: logo-line 0.8s cubic-bezier(0.65, 0, 0.35, 1) 0.35s both;
+  }
+  .hero-after {
+    animation: hero-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) 1.05s both;
+  }
+}
+
+@keyframes logo-in-mark {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes logo-in {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes hero-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes logo-line {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
 }

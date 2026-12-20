@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, IBM_Plex_Sans_Arabic, JetBrains_Mono } from "next/font/google";
+import { Aref_Ruqaa, Geist, IBM_Plex_Sans_Arabic, JetBrains_Mono, Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import { CvButton } from "@/components/CvButton";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
@@ -12,8 +12,17 @@ const jetbrains = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["lati
 const arabic = IBM_Plex_Sans_Arabic({
   variable: "--font-arabic",
   subsets: ["arabic"],
-  weight: ["400"],
+  weight: ["400", "600"],
 });
+// Ruqaa calligraphy for both names in the logo.
+const calligraphy = Aref_Ruqaa({
+  variable: "--font-ruqaa",
+  subsets: ["arabic", "latin"],
+  weight: "700",
+});
+// Logo: a high-contrast italic serif for the SH monogram and a clean geometric sans for the name.
+const playfair = Playfair_Display({ variable: "--font-playfair", subsets: ["latin"], weight: "900", style: "italic" });
+const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -64,7 +73,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-theme={DEFAULT_THEME}
       data-color={DEFAULT_COLOR}
       suppressHydrationWarning
-      className={`${geist.variable} ${jetbrains.variable} ${arabic.variable}`}
+      className={`${geist.variable} ${jetbrains.variable} ${arabic.variable} ${calligraphy.variable} ${playfair.variable} ${jakarta.variable}`}
     >
       <head>
         {/* Applies the saved or system theme before first paint (no flash). */}

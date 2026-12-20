@@ -83,10 +83,7 @@ export function Navbar({ cvButton, cvButtonMobile }: Props) {
       </a>
       <nav aria-label="Main" className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
         <Link href="/#home" className="flex items-center gap-2.5" aria-label={`${site.name}, home`}>
-          <Logo width={46} priority />
-          <span className="hidden font-mono text-sm text-muted sm:inline">
-            <span className="text-accent">&gt;</span> {site.handle}
-          </span>
+          <Logo size={13} />
         </Link>
 
         <ul className="hidden items-center gap-1 lg:flex">

@@ -37,7 +37,7 @@ export function Section({
   className?: string;
 }) {
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className={`py-16 sm:py-24 ${className}`}>
+    <section id={id} aria-labelledby={`${id}-title`} className={`py-12 sm:py-16 ${className}`}>
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading id={`${id}-title`} index={index} kicker={kicker} title={title} intro={intro} />
         {children}
@@ -61,7 +61,7 @@ export function SectionHeading({
   intro?: string;
 }) {
   return (
-    <header className="mb-12 max-w-2xl">
+    <header className="mb-8 max-w-2xl sm:mb-10">
       <p className="flex items-center gap-2.5 font-mono text-[13px] text-accent">
         <span>{index}</span>
         <span aria-hidden="true" className="flex items-center">

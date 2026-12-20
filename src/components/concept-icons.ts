@@ -1,8 +1,9 @@
 // Icons for skills and tools that have no brand logo in simple-icons.
 // TechTag uses the brand logo when there is one, then this map, then a generic icon.
-import { createElement } from "react";
+import { createElement, type ComponentType } from "react";
 import {
   AppWindow,
+  Coffee,
   Boxes,
   Braces,
   BrainCircuit,
@@ -15,7 +16,6 @@ import {
   Database,
   Flag,
   GitFork,
-  Hash,
   Kanban,
   KeyRound,
   Layers,
@@ -46,12 +46,13 @@ import {
   Waypoints,
   Wifi,
   Workflow,
-  type LucideIcon,
 } from "lucide-react";
 
-const conceptIcons: Record<string, LucideIcon> = {
+const conceptIcons: Record<string, ComponentType<{ className?: string; strokeWidth?: number; "aria-hidden"?: boolean }>> = {
   // Languages and game development
-  "C#": Hash,
+  "C#": CSharpIcon,
+  Java: Coffee,
+  MySQL: Database,
   SQL: Database,
   "Level Design": Ruler,
   URP: Layers,
@@ -106,6 +107,26 @@ const conceptIcons: Record<string, LucideIcon> = {
   "Event Organization": CalendarCheck,
   "Presentation Skills": Presentation,
 };
+
+/** The C# logo (a hexagon holding C#), drawn in the same line style as the other icons. */
+function CSharpIcon({ className, strokeWidth = 2 }: { className?: string; strokeWidth?: number }) {
+  return createElement(
+    "svg",
+    {
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth,
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      className,
+      "aria-hidden": true,
+    },
+    createElement("path", { d: "M12 2.5 20.5 7.25v9.5L12 21.5 3.5 16.75v-9.5z" }),
+    createElement("path", { d: "M11.6 9.6a3.2 3.2 0 1 0 0 4.8", strokeWidth: strokeWidth * 0.85 }),
+    createElement("path", { d: "M14.6 10.6h3.2M14.6 13.4h3.2M15.4 9.4v5.2M17 9.4v5.2", strokeWidth: strokeWidth * 0.6 }),
+  );
+}
 
 /** The icon for a skill without a brand logo; a generic sparkle when it has no entry. */
 export function ConceptIcon({ name, className }: { name: string; className?: string }) {

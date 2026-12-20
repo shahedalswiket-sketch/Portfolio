@@ -4,7 +4,7 @@ export const about = {
   paragraphs: [
     "I'm a fifth-year Computer Science student at Imam Abdulrahman Bin Faisal University. My work spans game development, web development, UI/UX, and hardware projects built with Arduino and ESP32.",
     "I completed a four-month internship at Sandouq Studio, where I worked with a professional game development team and then supported the marketing team on game promotion and launch activities. Seeing both sides taught me how games are built and how they reach players.",
-    "I'm especially interested in 3D game development, artificial intelligence, web technologies, and embedded systems. Long term, I want to gain international experience in the game industry, take part in more game jams, and eventually build my own game studio.",
+    "I'm especially interested in 3D game development, artificial intelligence, web technologies, and embedded systems. Long term, I want to gain international experience in the game industry and take part in more game jams.",
   ],
   highlights: [
     {
@@ -28,7 +28,6 @@ export const about = {
     { label: "Based in", value: "Qatif, Saudi Arabia" },
     { label: "Studying", value: "BSc Computer Science, IAU" },
     { label: "Graduating", value: "2027 (expected)" },
-    { label: "Exploring", value: "Unreal Engine" },
   ],
 };
 

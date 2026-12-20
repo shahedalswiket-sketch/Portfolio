@@ -11,7 +11,7 @@ export const site = {
   /** Set to true to show the phone number in the contact section. */
   showPhone: true,
   intro:
-    "I'm a Computer Science student passionate about building interactive experiences and practical software solutions. My interests span game development, web technologies, artificial intelligence, and embedded systems. I enjoy combining technical problem-solving with creative thinking to turn ideas into functional projects.",
+    "A Computer Science student building interactive experiences and practical software across games, the web, AI, and embedded systems.",
   description:
     "Portfolio of Shahed Mohamed Al Swiket, a Computer Science student and developer working across game development, web development, AI, and embedded systems.",
   /** Public URL of the deployed site, used for SEO metadata. */

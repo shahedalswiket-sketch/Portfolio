@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight, FileText, UsersRound } from "lucide-react";
+import { siGithub } from "simple-icons";
 import { getProject, projects } from "@/content/projects";
 import { MediaSlot, Pending, ProjectPreview, StatusBadge, TechTag } from "@/components/ui";
 
@@ -28,6 +29,11 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
 
   const index = projects.findIndex((p) => p.slug === project.slug);
   const next = projects[(index + 1) % projects.length];
+  const repos = [
+    ...new Set(
+      project.media.flatMap((m) => (m.link && m.link.href.startsWith("https://github.com/") ? [m.link.href] : [])),
+    ),
+  ];
 
   return (
     <article className="mx-auto max-w-6xl px-5 pb-24 pt-28 sm:px-8 sm:pt-32">
@@ -194,6 +200,33 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
               ))}
             </ul>
           </div>
+
+          {repos.length > 0 ? (
+            <div className="rounded-2xl border border-line bg-surface p-5">
+              <h2 className="font-mono text-xs uppercase tracking-wider text-subtle">Source code</h2>
+              <ul className="mt-3 space-y-2">
+                {repos.map((href) => (
+                  <li key={href}>
+                    <a
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 rounded-xl border border-line bg-surface-2 px-3.5 py-2.5 text-sm text-ink transition-colors hover:border-accent"
+                    >
+                      <svg viewBox="0 0 24 24" className="size-5 shrink-0 fill-current text-accent" aria-hidden="true">
+                        <path d={siGithub.path} />
+                      </svg>
+                      <span className="min-w-0 flex-1 truncate font-mono text-xs">
+                        {href.split("/").pop()}
+                      </span>
+                      <ArrowUpRight className="size-4 shrink-0 text-subtle transition-colors group-hover:text-accent" aria-hidden="true" />
+                      <span className="sr-only">(opens GitHub in a new tab)</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
         </aside>
       </div>
 
