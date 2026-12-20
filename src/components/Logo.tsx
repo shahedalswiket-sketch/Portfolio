@@ -1,7 +1,7 @@
 type Props = {
   /**
    * "full": SH monogram beside the Arabic and English names.
-   * "hero": the same layout, centered and animated in (homepage hero).
+   * "hero": the same layout in the color theme's accent, animated in (homepage hero).
    * "mark": the SH monogram only.
    */
   variant?: "full" | "hero" | "mark";
@@ -43,7 +43,7 @@ export function Logo({ variant = "full", size = 14, decorative = false, classNam
       <span {...a11y} className={`inline-flex items-center gap-[0.8em] ${className}`} style={{ fontSize: size }}>
         <span
           aria-hidden="true"
-          className="logo-in-mark font-display pr-[0.08em] text-[2.6em] font-black italic leading-none tracking-[-0.06em] text-ink"
+          className="logo-in-mark font-display pr-[0.08em] text-[2.6em] font-black italic leading-none tracking-[-0.06em] text-accent"
         >
           SH
         </span>
@@ -52,7 +52,7 @@ export function Logo({ variant = "full", size = 14, decorative = false, classNam
           <span
             lang="ar"
             dir="rtl"
-            className="logo-in logo-in-2 font-calligraphy text-[1.35em] font-bold leading-[1.35] text-ink"
+            className="logo-in logo-in-2 font-calligraphy text-[1.35em] font-bold leading-[1.35] text-accent"
           >
             شهد آل سويكت
           </span>
