@@ -1,4 +1,4 @@
-import { Download } from "lucide-react";
+import { FileText } from "lucide-react";
 import { site } from "@/content/site";
 
 type Props = { variant?: "solid" | "outline"; size?: "sm" | "md"; className?: string };
@@ -20,9 +20,9 @@ export function CvButton({ variant = "outline", size = "md", className = "" }: P
   if (!site.cv.available) return null;
 
   return (
-    <a href={`/${site.cv.fileName}`} download={site.cv.fileName} className={`${base} ${look}`}>
-      <Download className="size-4" aria-hidden="true" />
-      Download CV
+    <a href={`/${site.cv.fileName}`} target="_blank" rel="noopener noreferrer" className={`${base} ${look}`}>
+      <FileText className="size-4" aria-hidden="true" />
+      View CV
     </a>
   );
 }

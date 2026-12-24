@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { FileText, Mail, MapPin, Phone } from "lucide-react";
 import { siGithub } from "simple-icons";
 import { site, socials } from "@/content/site";
 import { Section } from "../ui";
@@ -24,7 +24,7 @@ export function Contact() {
       index="08"
       kicker="contact"
       title="Let's work together"
-      intro="I'm open to internships, game studio opportunities, collaborations, and freelance projects. The quickest way to reach me is by email."
+      intro="Open to internships, game studio opportunities, collaborations, and freelance projects. Email is the fastest way to get in touch."
     >
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.3fr]">
         <div className="space-y-4">
@@ -36,7 +36,7 @@ export function Contact() {
               <Mail className="size-5" aria-hidden="true" />
             </span>
             <span>
-              <span className="block font-mono text-xs text-subtle">email me</span>
+              <span className="block font-mono text-xs text-subtle">email</span>
               <span className="block break-all font-medium text-ink group-hover:text-accent">{site.email}</span>
             </span>
           </a>
@@ -91,6 +91,19 @@ export function Contact() {
                 </li>
               );
             })}
+            {site.cv.available ? (
+              <li>
+                <a
+                  href={`/${site.cv.fileName}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-10 items-center gap-2 rounded-full border border-line bg-surface px-4 text-sm text-ink transition-colors hover:border-accent hover:text-accent"
+                >
+                  <FileText className="size-4" aria-hidden="true" />
+                  CV
+                </a>
+              </li>
+            ) : null}
           </ul>
         </div>
 

@@ -2,18 +2,18 @@
 
 export const about = {
   paragraphs: [
-    "I'm a fifth-year Computer Science student at Imam Abdulrahman Bin Faisal University. My work spans game development, web development, UI/UX, and hardware projects built with Arduino and ESP32.",
-    "I completed a four-month internship at Sandouq Studio, where I worked with a professional game development team and then supported the marketing team on game promotion and launch activities. Seeing both sides taught me how games are built and how they reach players.",
-    "I'm especially interested in 3D game development, artificial intelligence, web technologies, and embedded systems. Long term, I want to gain international experience in the game industry and take part in more game jams.",
+    "Fifth-year Computer Science student at Imam Abdulrahman Bin Faisal University, focused on game development, with hands-on experience in web development, UI/UX design, and embedded systems using Arduino and ESP32. Head of the Game Development Committee at the university's Programming Club, organizing workshops and lectures for students.",
+    "Completed a four-month traineeship at Sandouq Studio: two months with the game development team, contributing to level design and the migration from Unity's Built-in Render Pipeline to URP, followed by two months with the marketing team, supporting game promotion and launch activities. This experience provided a complete view of how games are developed and brought to market.",
+    "Particularly interested in 3D game development, artificial intelligence, web technologies, and embedded systems. Aiming to build international experience in the game industry and to participate in more game jams.",
   ],
   highlights: [
     {
       title: "Works across disciplines",
-      body: "Game development, web, AI research, and embedded hardware, from Unity scripting to ESP32 builds.",
+      body: "Game development, web, AI, and embedded hardware, from Unity scripting to ESP32 builds.",
     },
     {
       title: "Contributes to teams",
-      body: "Studio team at Sandouq, a 13-person graduation project, and a hackathon team.",
+      body: "Worked in a studio team at Sandouq, a 13-person graduation project, and a hackathon team.",
     },
     {
       title: "Organizes and leads",
@@ -21,7 +21,7 @@ export const about = {
     },
     {
       title: "Builds and promotes",
-      body: "Hands-on with both development and game marketing, so I understand how a product reaches its audience.",
+      body: "Hands-on experience in both game development and marketing, with an understanding of how a product reaches its audience.",
     },
   ],
   facts: [
@@ -38,30 +38,30 @@ export const experience = [
     track: "Game Development & Marketing",
     duration: "4 months",
     summary:
-      "Completed a four-month internship at Sandouq Studio, gaining practical exposure to the game industry.",
+      "A four-month traineeship offering hands-on experience in the game industry, split between the development and marketing teams.",
     phases: [
       {
         label: "Phase 01",
         duration: "2 months",
         title: "Game development team",
-        body: "Worked with the game development team in a professional studio workflow.",
+        body: "Contributed to level design and supported the migration from Unity's Built-in Render Pipeline to URP within a professional studio workflow.",
       },
       {
         label: "Phase 02",
         duration: "2 months",
         title: "Marketing team",
-        body: "Supported the marketing team with game promotion and launch-related activities.",
+        body: "Supported game promotion and launch activities.",
       },
     ],
     takeaway:
-      "Seeing a game from both sides — how it is built inside a studio and how it is prepared for players at launch.",
+      "A view of game production from both sides: how a game is built inside a studio and how it is brought to players at launch.",
   },
 ];
 
 export const education = [
   {
     school: "Imam Abdulrahman Bin Faisal University",
-    degree: "Bachelor of Computer Science",
+    degree: "Bachelor of Science in Computer Science",
     detail: "Fifth-year student",
     graduation: "Expected 2027",
   },
@@ -73,9 +73,8 @@ export const leadership = [
     place: "Imam Abdulrahman Bin Faisal University",
     role: "Head of Game Development Committee",
     points: [
-      "Organizing workshops",
-      "Organizing lectures",
-      "Supporting game development learning activities",
+      "Organize workshops and lectures on game development",
+      "Support game development learning activities across the club",
     ],
   },
   {
@@ -83,8 +82,8 @@ export const leadership = [
     place: "Al Yamamah University",
     role: "Team member, Team 4ward",
     points: [
-      "Developed the Continuum platform with Team 4ward",
-      "Advanced with the team to the second phase",
+      "Built Continuum, an AI-powered knowledge search platform, with Team 4ward",
+      "Advanced to the second phase of the hackathon",
       "Attended the Pre-FARQ workshops",
     ],
     link: { label: "View Continuum", href: "/projects/continuum" },
@@ -92,8 +91,8 @@ export const leadership = [
 ];
 
 export const goals = [
-  "Wrapping up my CS degree and AI graduation project",
-  "Leading the Game Development Committee at my university's programming club",
+  "Completing the Computer Science degree and the machine learning graduation project",
+  "Leading the Game Development Committee at the university's Programming Club",
   "Building small Unity prototypes to sharpen gameplay programming",
   "Learning 3D modeling and 3D game workflows",
 ];

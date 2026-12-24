@@ -4,7 +4,7 @@ export const site = {
   name: "Shahed Mohamed Al Swiket",
   arabicName: "شهد محمد آل سويكت",
   handle: "shahed_al_swiket",
-  title: "Computer Programmer | Web & Game Developer",
+  title: "Computer Programmer | Software & Game Developer",
   location: "Qatif, Saudi Arabia",
   email: "shahedalswiket@gmail.com",
   phone: "+966 593344906",
@@ -17,9 +17,9 @@ export const site = {
   /** Public URL of the deployed site, used for SEO metadata. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   cv: {
-    /** Place the PDF at /public/<fileName>; the button activates automatically on the next build. */
+    /** The PDF lives at /public/<fileName>. Set `available` to false to hide the Download CV button. */
     fileName: "Shahed_Mohamed_Al_Swiket_CV.pdf",
-    available: process.env.NEXT_PUBLIC_CV_AVAILABLE === "1",
+    available: true,
   },
 } as const;
 

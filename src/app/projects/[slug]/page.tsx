@@ -168,7 +168,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
         <aside className="space-y-5 lg:sticky lg:top-24 lg:h-fit">
           {project.teamEffort || !project.contributions ? null : (
             <div className="rounded-2xl border border-accent/40 bg-surface p-5">
-              <h2 className="font-mono text-xs uppercase tracking-wider text-accent">My contributions</h2>
+              <h2 className="font-mono text-xs uppercase tracking-wider text-accent">Individual contributions</h2>
               <ul className="mt-3 space-y-2.5">
                 {project.contributions.map((c) => (
                   <li key={c} className="flex gap-2.5 text-sm text-ink">

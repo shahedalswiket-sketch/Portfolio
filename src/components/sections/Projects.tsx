@@ -66,7 +66,7 @@ function ProjectCard({ project, layout = "stacked" }: { project: Project; layout
             <p className="font-mono text-[11px] uppercase tracking-wider text-accent">Team project</p>
           ) : project.contributions ? (
             <>
-              <p className="font-mono text-[11px] uppercase tracking-wider text-accent">My contribution</p>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-accent">Individual contribution</p>
               <p className="mt-1 text-sm leading-relaxed text-ink">{project.contributions.join(" · ")}</p>
             </>
           ) : (
@@ -148,7 +148,7 @@ export function Projects() {
       index="03"
       kicker="projects"
       title="Selected projects"
-      intro="Games, web platforms, AI, and hardware. For team projects, each card states my own contribution separately from the team's work."
+      intro="Games, web platforms, AI, and hardware. For team projects, each card lists the individual contribution separately from the team's work."
     >
       <div className="space-y-12">
         <div>

@@ -67,7 +67,7 @@ export const projects: Project[] = [
       "The platform aims to preserve the knowledge and challenges from previous projects so future teams can learn from them, and provides semantic search across that knowledge using Retrieval-Augmented Generation (RAG).",
     ],
     status: "Live Prototype",
-    tech: ["React", "Node.js", "Express", "Supabase", "pgvector", "OpenAI API"],
+    tech: ["React", "Node.js", "Express", "Supabase", "pgvector", "OpenAI API", "RAG", "Firebase Hosting"],
     team: "Team 4ward — FARQ Hackathon, Al Yamamah University",
     contributions: null,
     teamEffort: true,
@@ -109,10 +109,10 @@ export const projects: Project[] = [
     overview: [
       "AeroWise is a graduation project proposal: a machine learning system designed to predict flight delays and suggest alternatives such as other flights, hotels, and rides.",
       "The project incorporates explainability techniques using SHAP, so predictions can be understood rather than taken as a black box.",
-      "I contributed to every chapter of the proposal and built two of its key deliverables: the interactive prototype and the proposal defense presentation.",
+      "Contributed to every chapter of the proposal and built two of its key deliverables: the interactive prototype and the proposal defense presentation.",
     ],
     status: "In Development",
-    tech: ["Machine Learning", "SHAP Explainability", "HTML", "CSS", "JavaScript", "React", "Vite"],
+    tech: ["Machine Learning", "SHAP Explainability", "HTML", "CSS", "JavaScript", "React", "Vite", "Vercel"],
     team: "Graduation project team of 13 students",
     contributions: [
       "Built the interactive AeroWise prototype",
@@ -173,10 +173,23 @@ export const projects: Project[] = [
     overview: [
       "VoltGuard is a charging protection system built for the Mobile Computing course (CS 513) at Imam Abdulrahman Bin Faisal University by a team of 8 students.",
       "It combines a web application, a Node.js and Express backend, and an ESP32 hardware prototype. A DHT11 sensor measures temperature and humidity; when the reading reaches the 33°C prototype threshold, the relay disconnects the charging power, the red LED and buzzer turn on, and the ESP32 confirms the cutoff to the server.",
-      "I built the complete hardware circuit, connected it to the laptop, and ran the full system end to end.",
+      "Built the complete hardware circuit, connected it to the laptop, and ran the full system end to end.",
     ],
     status: "Completed",
-    tech: ["ESP32", "Arduino", "C++", "Node.js", "Express", "HTML", "Figma"],
+    tech: [
+      "ESP32",
+      "C++",
+      "Node.js",
+      "Express",
+      "JavaScript",
+      "WebSockets",
+      "REST API",
+      "HTML",
+      "Figma",
+      "Arduino IDE",
+      "ArduinoJson",
+      "DHT11 Sensor",
+    ],
     team: "Team of 8 students, Mobile Computing course (CS 513)",
     contributions: [
       "Built the complete hardware circuit: ESP32, DHT11 sensor, relay, buzzer, and LEDs",
@@ -280,7 +293,17 @@ export const projects: Project[] = [
     ],
     status: "Completed",
     team: "Team of 7 students, Data Mining and Warehousing (CIS 517)",
-    tech: ["Python", "Google Colab", "Pandas", "scikit-learn", "K-Means Clustering", "RFM Segmentation"],
+    tech: [
+      "Python",
+      "Google Colab",
+      "Pandas",
+      "scikit-learn",
+      "K-Means Clustering",
+      "RFM Segmentation",
+      "Agglomerative Clustering",
+      "PCA",
+      "Silhouette Analysis",
+    ],
     contributions: [
       "Verified the final analysis and results",
       "Created the data visualizations",
@@ -488,7 +511,7 @@ export const projects: Project[] = [
     ],
     status: "Completed",
     team: "Team of 6 students, Software Engineering (CS 411)",
-    tech: ["Figma", "Arduino", "C++"],
+    tech: ["Figma", "Arduino", "C++", "Arduino Uno", "IRremote", "I2C LCD", "PIR Motion Sensor"],
     contributions: [
       "Built the Arduino demonstrator and wrote its code",
       "Contributed to the project documents throughout: management plan, requirements specification, design specification, and test plan",
@@ -584,11 +607,19 @@ export const projects: Project[] = [
       "A lost-and-found platform for university campuses, designed with a user-centered process and exhibited at the Future Innovations Exhibition.",
     overview: [
       "Raji'aha (رجّعها) is a lost-and-found platform for university campuses. Students report lost or found items, the system suggests likely matches, and owners verify their claims before an item is returned.",
-      "It was the Human-Computer Interaction course project at Imam Abdulrahman bin Faisal University (Jubail), supervised by Ms. Hanan Aljasim, and was worth 70 marks of the course grade. I led the team of 7. The work was written up as an IEEE-format paper and presented at the Future Innovations Exhibition.",
+      "It was the Human-Computer Interaction course project at Imam Abdulrahman Bin Faisal University (Jubail), supervised by Ms. Hanan Aljasim, with Shahed leading the team of 7. The work was written up as an IEEE-format paper and presented at the Future Innovations Exhibition.",
     ],
     status: "Completed",
-    team: "Team of 7 students, Human-Computer Interaction course (70-mark project)",
-    tech: ["Figma"],
+    team: "Team of 7 students, Human-Computer Interaction course",
+    tech: [
+      "Figma",
+      "User-Centered Design",
+      "Usability Testing",
+      "Heuristic Evaluation",
+      "User Interviews",
+      "Paper Prototyping",
+      "Surveys",
+    ],
     contributions: [
       "Team leader: coordinated the team of 7 through every phase of the project",
       "Worked across the whole project: user interviews, sketches, Figma prototyping, heuristic evaluation, usability testing, and the research paper",
@@ -690,7 +721,7 @@ export const projects: Project[] = [
     ],
     status: "Completed",
     team: "Team of 5 students, Language Theory & Finite Automata (CS 422 – CS303)",
-    tech: ["ANTLR4", "Java", "Graphviz"],
+    tech: ["ANTLR4", "Java", "Graphviz", "DFA", "Context-Free Grammar"],
     contributions: [
       "Worked across the whole project: the language definition, the DFA, the context-free grammar, the ANTLR4 implementation, the report, and the poster",
     ],
@@ -784,7 +815,7 @@ export const projects: Project[] = [
     ],
     status: "Completed",
     team: "Team of 4 students, Algorithm Analysis & Design (CS412)",
-    tech: ["Python", "PyCryptodome"],
+    tech: ["Python", "PyCryptodome", "AES-256", "ChaCha20", "RSA-2048"],
     contributions: [
       "Worked across the whole project: implementing and benchmarking the three ciphers, the complexity analysis, the report, and the poster",
     ],
@@ -810,7 +841,7 @@ export const projects: Project[] = [
         body: [
           "At 60 KB, ChaCha20 encrypted in 0.12 ms, AES in 1.01 ms, and RSA in 110.5 ms: ChaCha20 was about 9× faster than AES and about 950× faster than RSA. The ranking never changed as the input grew.",
           "All three grow linearly, as the analysis predicts: time per KB levels off to a constant. RSA decryption was about 6× slower than its encryption because its private exponent is far longer than the public one.",
-          "One RSA trial took about two hours (the laptop most likely slept mid-run). It was identified as an outlier and excluded rather than allowed to distort the average.",
+          "One RSA trial took about two hours, most likely because the laptop went to sleep mid-run. It was identified as an outlier and excluded rather than allowed to distort the average.",
         ],
       },
       {
@@ -854,7 +885,7 @@ export const projects: Project[] = [
     ],
     status: "Completed",
     team: "Team of 5 students, OOP 2 (CS 321) and Databases (CIS 235)",
-    tech: ["Java", "Swing", "MySQL", "JDBC"],
+    tech: ["Java", "Java Swing", "MySQL", "JDBC", "SQL", "Maven"],
     contributions: [
       "Worked across the whole project: the Java Swing interface, the MySQL database, and the presentation",
     ],
@@ -878,8 +909,8 @@ export const projects: Project[] = [
       {
         title: "Challenges",
         body: [
-          "Designing a clean layout in Java Swing took practice with layout managers and reusing tested components.",
-          "Reservations, wallet balance, and points caused logic errors at first. Object-oriented design that separates data handling from the UI fixed them. Slowdowns when doing several tasks were fixed by optimizing loops and removing unneeded code.",
+          "Building a clean Java Swing layout required practice with layout managers and reusing tested components.",
+          "Reservations, wallet balance, and points initially caused logic errors, which were resolved with an object-oriented design that separates data handling from the UI. Performance issues when running several tasks at once were resolved by optimizing loops and removing redundant code.",
         ],
       },
     ],

@@ -36,6 +36,7 @@ export const metadata: Metadata = {
   keywords: [
     "Shahed Al Swiket",
     "game developer",
+    "software developer",
     "web developer",
     "computer programmer",
     "Unity",

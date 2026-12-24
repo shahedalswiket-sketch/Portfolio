@@ -116,8 +116,8 @@ export function Goals() {
       id="goals"
       index="07"
       kicker="now"
-      title="What I'm doing now"
-      intro="What I'm focused on at the moment."
+      title="Current focus"
+      intro="Current priorities and areas of growth."
     >
       <div className="overflow-hidden rounded-2xl border border-line bg-surface">
         <div className="border-b border-line px-5 py-3 font-mono text-xs text-subtle">~/shahed/NOW.md</div>

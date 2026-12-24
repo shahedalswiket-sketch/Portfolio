@@ -2,6 +2,7 @@
 // Names without an entry render with a neutral marker instead of a logo.
 import {
   siApache,
+  siApachemaven,
   siArduino,
   siC,
   siCplusplus,
@@ -9,6 +10,7 @@ import {
   siEspressif,
   siExpress,
   siFigma,
+  siFirebase,
   siGit,
   siGithub,
   siGooglecolab,
@@ -17,6 +19,7 @@ import {
   siJetpackcompose,
   siKalilinux,
   siKotlin,
+  siMysql,
   siNodedotjs,
   siPandas,
   siPhp,
@@ -27,6 +30,7 @@ import {
   siSupabase,
   siUnity,
   siUnrealengine,
+  siVercel,
   siVite,
   type SimpleIcon,
 } from "simple-icons";
@@ -59,6 +63,12 @@ const icons: Record<string, SimpleIcon> = {
   JavaScript: siJavascript,
   Express: siExpress,
   pgvector: siPostgresql,
+  "Arduino IDE": siArduino,
+  "Arduino Uno": siArduino,
+  "Firebase Hosting": siFirebase,
+  Vercel: siVercel,
+  MySQL: siMysql,
+  Maven: siApachemaven,
 };
 
 export function getTechIcon(name: string): SimpleIcon | undefined {

@@ -28,12 +28,13 @@ export function Hero() {
         <p className="hero-after mt-8 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-brand text-[13px] font-medium uppercase tracking-[0.22em] text-muted sm:text-sm">
           <span>Computer Programmer</span>
           <span aria-hidden="true" className="text-accent">|</span>
-          <span>Web &amp; Game Developer</span>
+          <span>Software &amp; Game Developer</span>
         </p>
 
         <p className="hero-after mt-6 max-w-xl text-pretty text-[17px] leading-relaxed text-muted">{site.intro}</p>
 
         <div className="hero-after mt-9 flex flex-wrap items-center justify-center gap-x-2 gap-y-3">
+          <CvButton />
           <a
             href="#projects"
             className="group inline-flex h-12 items-center gap-2 rounded-full bg-accent px-6 text-[15px] font-medium text-accent-ink transition hover:opacity-90"
@@ -41,7 +42,6 @@ export function Hero() {
             View My Projects
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
           </a>
-          <CvButton />
           <a
             href="#contact"
             className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-[15px] font-medium text-ink underline-offset-4 transition hover:text-accent hover:underline"

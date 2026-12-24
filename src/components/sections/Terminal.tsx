@@ -8,7 +8,7 @@ const lines: Line[] = [
   { kind: "cmd", text: "whoami" },
   { kind: "out", text: site.handle },
   { kind: "cmd", text: "cat role.txt" },
-  { kind: "out", text: "Computer Programmer · Web & Game Developer" },
+  { kind: "out", text: "Computer Programmer · Software & Game Developer" },
   { kind: "cmd", text: "ls ./interests" },
   {
     kind: "out",
@@ -36,7 +36,7 @@ const lines: Line[] = [
     ),
   },
   { kind: "cmd", text: "git log --oneline -1 experience" },
-  { kind: "out", text: <span><Num>a4f2c1e</Num> internship @ Sandouq Studio · dev + marketing</span> },
+  { kind: "out", text: <span><Num>a4f2c1e</Num> traineeship @ Sandouq Studio · dev + marketing</span> },
 ];
 
 function Key({ children }: { children: React.ReactNode }) {
