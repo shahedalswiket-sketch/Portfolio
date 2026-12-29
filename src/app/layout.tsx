@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { site } from "@/content/site";
 import { DEFAULT_COLOR, DEFAULT_THEME, themeBootScript } from "@/lib/theme";
+import { BirthdayPopup } from "@/components/birthday/BirthdayPopup"; // BIRTHDAY POPUP (temporary): delete this line
 import "./globals.css";
 
 const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
@@ -81,6 +82,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       </head>
       <body className="min-h-dvh">
+        <BirthdayPopup />{/* BIRTHDAY POPUP (temporary): delete this line */}
         <Navbar cvButton={<CvButton size="sm" />} cvButtonMobile={<CvButton size="sm" />} />
         <main id="main">{children}</main>
         <Footer />
